@@ -1,9 +1,9 @@
 /* Eenvoudige offline-cache voor Run Coach. Verhoog CACHE bij elke update. */
-const CACHE = "bartlopen-10k-v1-c2-c3-logo3-p2-u2-m2-bugfix-schuifmelding-opslag-aftel-koppen-rec-smal-datum-wk-kop-tr";
+const CACHE = "bartlopen-10k-v1-c2-c3-logo3-p2-u2-m2-bugfix-schuifmelding-opslag-aftel-koppen-rec-smal-datum-wk-kop-tr-d6";
 const ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=7-c2-c3-p2-u2-m2-bugfix-schuifmelding-opslag-aftel-koppen-rec-smal-datum-wk-kop-tr",
+  "./styles.css?v=d6",
   "./app.js?v=7-c2-c3-p2-u2-m2-bugfix-schuifmelding-opslag-aftel-koppen-rec-smal-datum-wk-kop-tr",
   "./coach.jpg",
   "./coach-logo.png",
@@ -12,6 +12,7 @@ const ASSETS = [
   "./icon-512.png",
   "./apple-touch-icon.png",
   "./manifest.json",
+  "./decor.svg",
 ];
 
 self.addEventListener("install", (e) => {
